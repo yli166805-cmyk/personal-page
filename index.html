@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4eaff">
+  <title>李雨潔｜我的奇幻小天地</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap');
+    :root{--ink:#46375e;--pink:#f6c9e8;--lav:#d9c8ff;--blue:#bce8f5;--deep:#7866ad}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:'Noto Sans TC',sans-serif;color:var(--ink);background:linear-gradient(145deg,#fff4fb 0%,#f0eaff 48%,#e8f8ff 100%);min-height:100vh;overflow-x:hidden}
+    body:before,body:after{content:"";position:fixed;border-radius:50%;filter:blur(2px);opacity:.55;z-index:-1;pointer-events:none}
+    body:before{width:340px;height:340px;background:#f7c9e8;top:8%;left:-180px}
+    body:after{width:420px;height:420px;background:#bce8f5;right:-220px;bottom:0}
+    nav{max-width:1050px;margin:auto;padding:22px 26px;display:flex;justify-content:space-between;align-items:center}
+    .brand{font-weight:900;letter-spacing:2px;color:#8069b3}
+    nav a{color:var(--ink);text-decoration:none;margin-left:20px;font-size:.9rem}
+    .hero{max-width:1050px;margin:30px auto 70px;padding:55px 7%;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:35px}
+    .eyebrow{display:inline-block;background:#fff9;padding:9px 16px;border:1px solid #fff;border-radius:99px;color:#9679bd;font-size:.85rem;letter-spacing:2px}
+    h1{font-size:clamp(3rem,8vw,5.6rem);line-height:1.12;margin:22px 0 16px;font-weight:900;letter-spacing:4px}
+    h1 span{background:linear-gradient(90deg,#dc8fbd,#8c83cf,#68b9d0);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:1.1rem;line-height:2;color:#76688c;max-width:520px}
+    .hero-art{min-height:340px;display:grid;place-items:center;position:relative}
+    .orb{width:min(310px,75vw);aspect-ratio:1;border-radius:48% 52% 58% 42%;background:linear-gradient(145deg,#f8d4ec,#d9d0ff 55%,#bcebf4);box-shadow:inset 12px 12px 35px #fff9,0 25px 70px #9e86c944;display:grid;place-items:center;transform:rotate(-8deg);border:2px solid #fff9}
+    .orb-inner{transform:rotate(8deg);text-align:center;font-size:5rem}
+    .orb-inner small{display:block;font-size:.95rem;letter-spacing:4px;color:#fff;text-shadow:0 2px 8px #927eb0}
+    .spark{position:absolute;color:#fff;font-size:2rem;text-shadow:0 2px 15px #b28ecb}
+    .s1{top:15%;left:12%}.s2{right:8%;top:20%;font-size:1.4rem}.s3{bottom:12%;right:14%}
+    .section{max-width:950px;margin:0 auto 75px;padding:0 25px}
+    .section-title{text-align:center;font-size:2rem;margin-bottom:28px}
+    .section-title span{color:#b77fb4}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:#ffffffb8;border:1px solid #fff;border-radius:24px;padding:27px 22px;box-shadow:0 12px 35px #8065a014;backdrop-filter:blur(8px);transition:transform .25s}
+    .card:hover{transform:translateY(-6px)}
+    .emoji{font-size:2rem}.card h3{margin:14px 0 8px}.card p{margin:0;color:#80738f;line-height:1.9}
+    .quote{max-width:780px;margin:0 auto 75px;padding:35px 25px;text-align:center;border-radius:28px;background:linear-gradient(110deg,#f6d9edcc,#dcd9ffcc,#d1f0f7cc);border:1px solid #fff}
+    .quote p{font-size:clamp(1.15rem,3vw,1.6rem);line-height:1.9;margin:0}
+    .quote small{display:block;margin-top:12px;color:#8875a8;letter-spacing:2px}
+    footer{text-align:center;padding:25px;color:#8c7e9e;font-size:.85rem}
+    @media(max-width:700px){nav{padding:18px}nav a{margin-left:10px;font-size:.8rem}.hero{grid-template-columns:1fr;text-align:center;margin:12px auto 40px;padding-top:35px}.lead{margin:auto}.hero-art{min-height:280px}.cards{grid-template-columns:1fr}.section{margin-bottom:55px}}
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="brand">✧ MY LITTLE WORLD</div>
+    <div><a href="#about">關於我</a><a href="#likes">我的喜好</a></div>
+  </nav>
+
+  <main>
+    <section class="hero" id="about">
+      <div>
+        <div class="eyebrow">♡ WELCOME TO MY WORLD ♡</div>
+        <h1>嗨！我是<br><span>李雨潔</span></h1>
+        <p class="lead">歡迎來到我的奇幻小天地！這裡裝滿了漫畫、小說、遊戲，還有各種天馬行空的小想法。</p>
+      </div>
+      <div class="hero-art" aria-label="粉紫與海藍色的夢幻裝飾">
+        <span class="spark s1">✧</span><span class="spark s2">♡</span><span class="spark s3">✦</span>
+        <div class="orb"><div class="orb-inner">🧚🏻‍♀️<small>JUST BE ME</small></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="likes">
+      <h2 class="section-title">✨ <span>關於我</span> ✨</h2>
+      <div class="cards">
+        <article class="card"><div class="emoji">📚</div><h3>我的興趣</h3><p>喜歡看各種漫畫和小說，沉浸在不同故事與角色的世界裡。</p></article>
+        <article class="card"><div class="emoji">🎮</div><h3>遊戲時間</h3><p>打遊戲也是生活中的快樂來源，享受每一次冒險與挑戰。</p></article>
+        <article class="card"><div class="emoji">💭</div><h3>我的專長</h3><p>發呆、亂想！腦袋裡總是有各種奇奇怪怪又有趣的小劇場。</p></article>
+      </div>
+    </section>
+
+    <section class="quote">
+      <p>「偶爾放空一下，讓想像力帶我去冒險。」</p>
+      <small>— 李雨潔的日常小宇宙 —</small>
+    </section>
+  </main>
+
+  <footer>Made with ♡ by 李雨潔 · 在自己的世界裡閃閃發光</footer>
+</body>
+</html>
