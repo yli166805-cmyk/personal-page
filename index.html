@@ -1,81 +1,31 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f4eaff">
-  <title>李雨潔｜我的奇幻小天地</title>
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap');
-    :root{--ink:#46375e;--pink:#f6c9e8;--lav:#d9c8ff;--blue:#bce8f5;--deep:#7866ad}
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{margin:0;font-family:'Noto Sans TC',sans-serif;color:var(--ink);background:linear-gradient(145deg,#fff4fb 0%,#f0eaff 48%,#e8f8ff 100%);min-height:100vh;overflow-x:hidden}
-    body:before,body:after{content:"";position:fixed;border-radius:50%;filter:blur(2px);opacity:.55;z-index:-1;pointer-events:none}
-    body:before{width:340px;height:340px;background:#f7c9e8;top:8%;left:-180px}
-    body:after{width:420px;height:420px;background:#bce8f5;right:-220px;bottom:0}
-    nav{max-width:1050px;margin:auto;padding:22px 26px;display:flex;justify-content:space-between;align-items:center}
-    .brand{font-weight:900;letter-spacing:2px;color:#8069b3}
-    nav a{color:var(--ink);text-decoration:none;margin-left:20px;font-size:.9rem}
-    .hero{max-width:1050px;margin:30px auto 70px;padding:55px 7%;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:35px}
-    .eyebrow{display:inline-block;background:#fff9;padding:9px 16px;border:1px solid #fff;border-radius:99px;color:#9679bd;font-size:.85rem;letter-spacing:2px}
-    h1{font-size:clamp(3rem,8vw,5.6rem);line-height:1.12;margin:22px 0 16px;font-weight:900;letter-spacing:4px}
-    h1 span{background:linear-gradient(90deg,#dc8fbd,#8c83cf,#68b9d0);-webkit-background-clip:text;background-clip:text;color:transparent}
-    .lead{font-size:1.1rem;line-height:2;color:#76688c;max-width:520px}
-    .hero-art{min-height:340px;display:grid;place-items:center;position:relative}
-    .orb{width:min(310px,75vw);aspect-ratio:1;border-radius:48% 52% 58% 42%;background:linear-gradient(145deg,#f8d4ec,#d9d0ff 55%,#bcebf4);box-shadow:inset 12px 12px 35px #fff9,0 25px 70px #9e86c944;display:grid;place-items:center;transform:rotate(-8deg);border:2px solid #fff9}
-    .orb-inner{transform:rotate(8deg);text-align:center;font-size:5rem}
-    .orb-inner small{display:block;font-size:.95rem;letter-spacing:4px;color:#fff;text-shadow:0 2px 8px #927eb0}
-    .spark{position:absolute;color:#fff;font-size:2rem;text-shadow:0 2px 15px #b28ecb}
-    .s1{top:15%;left:12%}.s2{right:8%;top:20%;font-size:1.4rem}.s3{bottom:12%;right:14%}
-    .section{max-width:950px;margin:0 auto 75px;padding:0 25px}
-    .section-title{text-align:center;font-size:2rem;margin-bottom:28px}
-    .section-title span{color:#b77fb4}
-    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-    .card{background:#ffffffb8;border:1px solid #fff;border-radius:24px;padding:27px 22px;box-shadow:0 12px 35px #8065a014;backdrop-filter:blur(8px);transition:transform .25s}
-    .card:hover{transform:translateY(-6px)}
-    .emoji{font-size:2rem}.card h3{margin:14px 0 8px}.card p{margin:0;color:#80738f;line-height:1.9}
-    .quote{max-width:780px;margin:0 auto 75px;padding:35px 25px;text-align:center;border-radius:28px;background:linear-gradient(110deg,#f6d9edcc,#dcd9ffcc,#d1f0f7cc);border:1px solid #fff}
-    .quote p{font-size:clamp(1.15rem,3vw,1.6rem);line-height:1.9;margin:0}
-    .quote small{display:block;margin-top:12px;color:#8875a8;letter-spacing:2px}
-    footer{text-align:center;padding:25px;color:#8c7e9e;font-size:.85rem}
-    @media(max-width:700px){nav{padding:18px}nav a{margin-left:10px;font-size:.8rem}.hero{grid-template-columns:1fr;text-align:center;margin:12px auto 40px;padding-top:35px}.lead{margin:auto}.hero-art{min-height:280px}.cards{grid-template-columns:1fr}.section{margin-bottom:55px}}
-  </style>
-</head>
-<body>
-  <nav>
-    <div class="brand">✧ MY LITTLE WORLD</div>
-    <div><a href="#about">關於我</a><a href="#likes">我的喜好</a></div>
-  </nav>
-
-  <main>
-    <section class="hero" id="about">
-      <div>
-        <div class="eyebrow">♡ WELCOME TO MY WORLD ♡</div>
-        <h1>嗨！我是<br><span>李雨潔</span></h1>
-        <p class="lead">歡迎來到我的奇幻小天地！這裡裝滿了漫畫、小說、遊戲，還有各種天馬行空的小想法。</p>
-      </div>
-      <div class="hero-art" aria-label="粉紫與海藍色的夢幻裝飾">
-        <span class="spark s1">✧</span><span class="spark s2">♡</span><span class="spark s3">✦</span>
-        <div class="orb"><div class="orb-inner">🧚🏻‍♀️<small>JUST BE ME</small></div></div>
-      </div>
-    </section>
-
-    <section class="section" id="likes">
-      <h2 class="section-title">✨ <span>關於我</span> ✨</h2>
-      <div class="cards">
-        <article class="card"><div class="emoji">📚</div><h3>我的興趣</h3><p>喜歡看各種漫畫和小說，沉浸在不同故事與角色的世界裡。</p></article>
-        <article class="card"><div class="emoji">🎮</div><h3>遊戲時間</h3><p>打遊戲也是生活中的快樂來源，享受每一次冒險與挑戰。</p></article>
-        <article class="card"><div class="emoji">💭</div><h3>我的專長</h3><p>發呆、亂想！腦袋裡總是有各種奇奇怪怪又有趣的小劇場。</p></article>
-      </div>
-    </section>
-
-    <section class="quote">
-      <p>「偶爾放空一下，讓想像力帶我去冒險。」</p>
-      <small>— 李雨潔的日常小宇宙 —</small>
-    </section>
-  </main>
-
-  <footer>Made with ♡ by 李雨潔 · 在自己的世界裡閃閃發光</footer>
-</body>
-</html>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#172b4d"><title>李雨潔｜日落海洋小宇宙</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#fff5ed;font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;background:#173653;overflow-x:hidden}
+.sky{position:fixed;inset:0;z-index:-2;overflow:hidden;background:linear-gradient(#26395f 0%,#765b79 36%,#e9977b 62%,#416b82 63%,#102b49 100%)}
+.sun{position:absolute;width:clamp(120px,18vw,220px);aspect-ratio:1;border-radius:50%;left:50%;top:35%;transform:translate(-50%,-50%);background:radial-gradient(circle at 35% 30%,#fff0c7,#ffc17e 60%,#ee8e78);box-shadow:0 0 65px 20px #ffb27b55;animation:breathe 5s ease-in-out infinite alternate}
+.reflection{position:absolute;top:55%;left:50%;width:34%;height:38%;transform:translateX(-50%);background:repeating-linear-gradient(to bottom,#ffd2a977 0 3px,transparent 3px 13px);filter:blur(5px);animation:shine 3s ease-in-out infinite alternate}
+.horizon{position:absolute;top:64%;width:100%;height:2px;background:#ffdbb899;box-shadow:0 0 25px #ffc69b}
+.wave{position:absolute;left:-15%;top:64%;width:130%;height:230px;border-radius:48% 52% 0 0/18% 22% 0 0;background:#173f60cc;border-top:2px solid #ffdab455;animation:drift 12s ease-in-out infinite alternate}
+.wave:nth-of-type(5){top:72%;background:#0c3153dd;animation-duration:17s;animation-direction:alternate-reverse}.wave:nth-of-type(6){top:80%;background:#071e39ee;animation-duration:20s}
+.stars{position:absolute;inset:0;background-image:radial-gradient(2px 2px at 12% 18%,#fff,transparent),radial-gradient(1px 1px at 78% 13%,#fff,transparent),radial-gradient(2px 2px at 89% 31%,#ffe2c8,transparent),radial-gradient(1px 1px at 32% 11%,#fff,transparent),radial-gradient(1px 1px at 61% 24%,#fff,transparent);opacity:.7}
+.wrap{width:min(900px,calc(100% - 36px));margin:auto;padding:26px 0 60px}nav{display:flex;justify-content:space-between;align-items:center}nav a{color:#fff0e5;text-decoration:none}.brand{letter-spacing:3px;color:#ffdfc4;font-size:.8rem}
+header{min-height:70vh;display:grid;align-content:center;text-align:center;padding:60px 0}.eyebrow{letter-spacing:5px;color:#ffe0c5;font-size:.8rem}h1{font-size:clamp(3.5rem,11vw,7rem);letter-spacing:.16em;margin:20px 0 12px;text-shadow:0 5px 30px #1b284955}.lead{font-size:clamp(1rem,2.5vw,1.25rem);letter-spacing:2px;color:#fff0e3}.scroll{margin-top:55px;font-size:.72rem;letter-spacing:4px;animation:float 2.4s infinite}.scroll:after{content:"";display:block;height:35px;width:1px;margin:12px auto;background:linear-gradient(#ffe2c9,transparent)}
+main{display:grid;gap:22px}.panel{padding:clamp(24px,5vw,42px);border:1px solid #ffffff40;border-radius:24px;background:#122c4a77;backdrop-filter:blur(13px);box-shadow:0 18px 55px #03102629;opacity:0;transform:translateY(24px);transition:.8s}.panel.show{opacity:1;transform:none}.kicker{font-size:.72rem;letter-spacing:3px;color:#ffc99f;margin:0 0 10px}h2{margin:0 0 16px;letter-spacing:3px;font-size:1.6rem}.panel p:not(.kicker){line-height:2;color:#f3eaf0;margin:0}.tags{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}.tag{border:1px solid #ffdcc455;border-radius:30px;padding:10px 16px;background:#ffffff10;transition:.25s}.tag:hover{transform:translateY(-5px);background:#ffbe912e}.quote{text-align:center;font-size:clamp(1.1rem,3vw,1.5rem);line-height:1.9;color:#ffe2ca}footer{text-align:center;padding:36px 0 8px;font-size:.76rem;letter-spacing:2px;color:#d8dce8}
+@keyframes drift{to{transform:translateX(4%) rotate(2deg)}}@keyframes shine{to{opacity:.8;transform:translateX(-50%) scaleX(1.2)}}@keyframes breathe{to{filter:brightness(1.15)}}@keyframes float{50%{transform:translateY(9px)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}.panel{opacity:1;transform:none}}
+</style></head>
+<body><div class="sky" aria-hidden="true"><div class="stars"></div><div class="sun"></div><div class="reflection"></div><div class="horizon"></div><div class="wave"></div><div class="wave"></div><div class="wave"></div></div>
+<div class="wrap"><nav><span class="brand">YUJIE'S LITTLE WORLD</span><a href="#about">認識我 ↓</a></nav>
+<header><div class="eyebrow">WELCOME TO MY WORLD</div><h1>李雨潔</h1><div class="lead">在日落與海浪之間，收藏自己的小宇宙。</div><div class="scroll">SCROLL TO EXPLORE</div></header>
+<main id="about">
+<section class="panel"><p class="kicker">01 / ABOUT ME</p><h2>關於我 ✦</h2><p>嗨！我是李雨潔。喜歡沉浸在自己的想像世界裡，腦袋常常飄到很遠的地方。偶爾發發呆、亂想一些有趣的事情，就是我的日常小樂趣。</p></section>
+<section class="panel"><p class="kicker">02 / MY FAVORITES</p><h2>我的興趣</h2><p>喜歡走進不同的故事，也喜歡在遊戲世界裡探索未知。漫畫、小說和遊戲，都是讓生活變得更有趣的小小入口。</p><div class="tags"><span class="tag">📚 看漫畫</span><span class="tag">📖 看小說</span><span class="tag">🎮 打遊戲</span></div></section>
+<section class="panel"><p class="kicker">03 / MY SPECIAL SKILL</p><h2>我的專長</h2><p class="quote">「發呆、亂想，讓想像力自由去旅行。」</p></section>
+<section class="panel"><p class="kicker">04 / A LITTLE NOTE</p><h2>我的小小世界</h2><p>像日落一樣溫柔，像海洋一樣藏著無限未知。希望每天都保留一點好奇、一點想像，還有屬於自己的快樂。</p></section>
+</main><footer>MADE WITH A LITTLE SUNSET & OCEAN ✦</footer></div>
+<script>const panels=document.querySelectorAll('.panel');const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}),{threshold:.15});panels.forEach(p=>observer.observe(p));</script>
+</body></html>
